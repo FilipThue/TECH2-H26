@@ -154,3 +154,9 @@ Thumbs.db
 *~2
 .*swp
 *.stswp
+
+# Separate repository (has its own .git)
+TECH2-H26-AI-week-FT/
+
+# Personal practice files (not tracked)
+workshops/my_own_practice/
